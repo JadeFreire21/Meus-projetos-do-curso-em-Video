@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário de Pré-Matrícula</title>
+
+    <!-- LINK PARA O ARQUIVO EXTERNO DE ESTILO -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Formulário de Pré-Matrícula – Escola Virtual</h2>
+
+<form action="#" method="post">
+
+    <fieldset>
+        <legend>Dados do Aluno</legend>
+
+        <label for="nomeAluno">Nome do Aluno:</label>
+        <input type="text" id="nomeAluno" name="nomeAluno" maxlength="40" required>
+
+        <label for="dataNasc">Data de Nascimento:</label>
+        <input type="date" id="dataNasc" name="dataNasc" required>
+    </fieldset>
+
+    <fieldset>
+        <legend>Filiação</legend>
+
+        <label for="nomeMae">Nome da Mãe:</label>
+        <input type="text" id="nomeMae" name="nomeMae" maxlength="40">
+
+        <label for="nomePai">Nome do Pai:</label>
+        <input type="text" id="nomePai" name="nomePai" maxlength="40">
+    </fieldset>
+
+    <fieldset>
+        <legend>Contato</legend>
+
+        <label for="telefone">Telefone (DDD + número + ramal):</label>
+        <input type="text" id="telefone" name="telefone" maxlength="20">
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" maxlength="40">
+    </fieldset>
+
+    <fieldset>
+        <legend>Informações Acadêmicas</legend>
+
+        <label for="serie">Série:</label>
+        <select id="serie" name="serie">
+            <option value="">Selecione...</option>
+            <option>Pré-escolar</option>
+            <option>1ª série</option>
+            <option>2ª série</option>
+            <option>3ª série</option>
+            <option>4ª série</option>
+            <option>5ª série</option>
+            <option>6ª série</option>
+            <option>7ª série</option>
+            <option>8ª série</option>
+            <option>1º ano (2º grau)</option>
+            <option>2º ano (2º grau)</option>
+            <option>3º ano (2º grau)</option>
+        </select>
+
+        <p>Turno preferencial:</p>
+        <div class="grupo-radio">
+            <label><input type="radio" name="turno" value="manhã"> Manhã</label>
+            <label><input type="radio" name="turno" value="tarde"> Tarde</label>
+        </div>
+    </fieldset>
+
+    <fieldset>
+        <legend>Atividades Extra-Curriculares</legend>
+
+        <div class="grupo-check">
+            <label><input type="checkbox" name="atividades" value="informática"> Informática</label>
+            <label><input type="checkbox" name="atividades" value="música"> Música</label>
+            <label><input type="checkbox" name="atividades" value="ballet"> Ballet</label>
+            <label><input type="checkbox" name="atividades" value="pintura"> Pintura</label>
+            <label><input type="checkbox" name="atividades" value="judô"> Judô</label>
+        </div>
+    </fieldset>
+
+    <button type="submit">Enviar Pré-Matrícula</button>
+    <button type="reset">Limpar</button>
+
+</form>
+
+</body>
+</html>
